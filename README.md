@@ -1,31 +1,66 @@
+<div align="center">
 
+# Hi, I'm Prakash Kakaralla 👋
 
-# 💫 About Me:
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Java+%26+Spring+Boot+Backend+Developer;Cards+%26+Payments+%7C+ISO+8583+%7C+EMV;Microservices+%E2%80%A2+REST+APIs+%E2%80%A2+Spring+Cloud" alt="Typing SVG" /></a>
 
-👋 Hi, I’m Prakash Kakaralla! I’m a software fresher and web developer with a strong foundation in both front-end and back-end technologies, passionate about creating user-friendly, efficient applications that make a positive impact.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prakash-kakaralla-712534249/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kakarllaprakash108@gmail.com)
 
-- 👀 Areas of Interest: I'm enthusiastic about building responsive, scalable web applications and continuously exploring new tools and technologies in web development.
-- 🌱 Currently Learning: Deepening my backend skills with Spring Boot and strengthening my knowledge of best practices in Java, REST APIs, and database management.
-- 💻 Skills: Proficient in JavaScript, HTML, CSS, React, Node.js, and familiar with modern frameworks and libraries.
-- 💞️ Collaboration Goals: Excited to collaborate on web development projects, open-source contributions, and innovative applications that make a difference.
-- 🌐 Looking for Opportunities: Eager to kickstart my career and grow within a team that values collaboration, creativity, and innovation.
-- 📫 How to Reach Me: Feel free to connect with me via kakarllaprakash108@gmail.com  [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prakash-kakaralla-712534249/) .
-
-
-I’m driven by a constant desire to learn, adapt, and contribute meaningfully to any project I’m part of. I look forward to opportunities where I can apply my skills and make a positive impact in a collaborative environment.
-
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prakash-kakaralla-712534249/) 
-
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Prakashkakarlla&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Prakashkakarlla&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Prakashkakarlla&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Prakashkakarlla&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 🧑‍💻 About me
+
+- 💳 **Project Engineer at Wipro**, working on **cards & payments certification**: issuer and acquirer testing, **ISO 8583** messaging, EMV
+- ☕ Building backend systems with **Java 17, Spring Boot 3 and Spring Cloud**
+- 🧩 Into **microservices, API security (JWT, Spring Security) and observability** (Zipkin, Grafana)
+- 🎯 Moving into **backend engineering at fintech companies**, where payments know-how meets clean code
+- 🎓 B.Tech, Computer Science, VIT-AP University (2024)
+
+---
+
+### 🛠️ Tech stack
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=java,spring,maven,mysql,redis,postman&theme=dark" />
+
+**Frontend & tools**
+
+<img src="https://skillicons.dev/icons?i=react,js,ts,html,css,git,github,linux,vscode,idea&theme=dark" />
+
+**Also comfortable with:** Spring Security & JWT · Spring Data JPA / Hibernate · Spring Cloud Gateway · Eureka · Config Server · Swagger / OpenAPI · Zipkin · Grafana · ISO 8583 · EMV
+
+---
+
+### 📌 Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🏦 **[Banking Services Microservices](https://github.com/Prakashkakarlla/Banking_Services_Microservices)** | 8-service banking system: account, card, loan, transaction and notification services behind an API gateway | Spring Cloud Gateway · Eureka · Config Server |
+| 📚 **[Library Management, with observability](https://github.com/Prakashkakarlla/LibraryManagementSystem_Graphana_Zipkin)** | Microservices for books, inventory, fines and transactions, with distributed tracing and dashboards | Spring Cloud · Zipkin · Grafana |
+| 🔐 **[REST Reference](https://github.com/Prakashkakarlla/Rest_Reference)** | Reference REST API: Spring Security + JWT, validation, JPA and Swagger docs | Spring Boot 3.5 · H2 · springdoc |
+| 🤖 **[Job Scraper AI](https://github.com/Prakashkakarlla/job-scraper-ai)** | AI-powered tool that extracts structured data from job postings | JavaScript |
+
+---
+
+### 📊 GitHub stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Prakashkakarlla&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prakashkakarlla&layout=compact&theme=github_dark&hide_border=true&langs_count=6" />
+
+<img src="https://streak-stats.demolab.com?user=Prakashkakarlla&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+💬 **Open to backend / fintech engineering roles.** Happy to talk payments, Spring Boot, or microservices.
+
+</div>
